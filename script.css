@@ -1,0 +1,33 @@
+
+function toggleMenu() {
+  document.getElementById("nav").classList.toggle("active");
+}
+
+document.getElementById("bookingForm").addEventListener("submit", function(e) {
+  e.preventDefault();
+
+  const name = document.getElementById("name").value;
+  const phone = document.getElementById("phone").value;
+  const car = document.getElementById("car").value;
+  const service = document.getElementById("service").value;
+  const date = document.getElementById("date").value;
+
+  const message = `Hello! I want to book a car service.
+
+Name: ${name}
+Phone: ${phone}
+Car: ${car}
+Service: ${service}
+Date: ${date}`;
+
+  // Replace with your WhatsApp business number
+  const whatsappNumber = "91XXXXXXXXXX";
+
+  window.open(
+    `https://wa.me/${whatsappNumber}?text=${encodeURIComponent(message)}`,
+    "_blank"
+  );
+});
+
+const dateInput = document.getElementById("date");
+dateInput.min = new Date().toISOString().split("T")[0];
