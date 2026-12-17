@@ -1,0 +1,142 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AutoLux | Premium Car Care</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<header>
+  <a href="#" class="logo">AUTO<span>LUX.</span></a>
+  <nav id="nav">
+    <a href="#home">Home</a>
+    <a href="#services">Services</a>
+    <a href="#about">About</a>
+    <a href="#contact">Contact</a>
+  </nav>
+  <a href="#booking" class="nav-btn">Book Service ↗</a>
+  <button class="menu" onclick="toggleMenu()">☰</button>
+</header>
+
+<section class="hero" id="home">
+  <div class="hero-content">
+    <p class="tag">PREMIUM AUTOMOTIVE CARE</p>
+    <h1>YOUR CAR<br>DESERVES <span>THE BEST.</span></h1>
+    <p class="hero-desc">
+      Professional car care, expert technicians and
+      exceptional service. We keep your car performing
+      at its absolute best.
+    </p>
+    <div class="hero-buttons">
+      <a href="#booking" class="primary-btn">Book Appointment ↗</a>
+      <a href="#services" class="secondary-btn">Explore Services</a>
+    </div>
+  </div>
+</section>
+
+<section class="stats">
+  <div><h2>10+</h2><p>Years Experience</p></div>
+  <div><h2>5K+</h2><p>Cars Serviced</p></div>
+  <div><h2>98%</h2><p>Happy Customers</p></div>
+  <div><h2>24/7</h2><p>Customer Support</p></div>
+</section>
+
+<section class="services" id="services">
+  <p class="tag">WHAT WE OFFER</p>
+  <h2>OUR PREMIUM <span>SERVICES</span></h2>
+  <p class="section-desc">Everything your vehicle needs, all in one place.</p>
+
+  <div class="service-grid">
+    <div class="service-card">
+      <div class="service-icon">🚘</div>
+      <h3>Car Washing</h3>
+      <p>Professional exterior washing and interior cleaning.</p>
+      <a href="#booking">Book Now ↗</a>
+    </div>
+    <div class="service-card">
+      <div class="service-icon">✨</div>
+      <h3>Car Detailing</h3>
+      <p>Premium polishing and detailing for a showroom finish.</p>
+      <a href="#booking">Book Now ↗</a>
+    </div>
+    <div class="service-card">
+      <div class="service-icon">⚙️</div>
+      <h3>Engine Service</h3>
+      <p>Complete engine inspection and expert maintenance.</p>
+      <a href="#booking">Book Now ↗</a>
+    </div>
+    <div class="service-card">
+      <div class="service-icon">🛢️</div>
+      <h3>Oil Change</h3>
+      <p>Quality engine oil replacement and filter inspection.</p>
+      <a href="#booking">Book Now ↗</a>
+    </div>
+    <div class="service-card">
+      <div class="service-icon">❄️</div>
+      <h3>AC Service</h3>
+      <p>Air conditioning inspection and cooling maintenance.</p>
+      <a href="#booking">Book Now ↗</a>
+    </div>
+    <div class="service-card">
+      <div class="service-icon">🔧</div>
+      <h3>General Repair</h3>
+      <p>Reliable repairs and complete vehicle diagnostics.</p>
+      <a href="#booking">Book Now ↗</a>
+    </div>
+  </div>
+</section>
+
+<section class="about" id="about">
+  <div>
+    <p class="tag">WHY CHOOSE US</p>
+    <h2>WE TAKE CARE<br>OF YOUR <span>DRIVE.</span></h2>
+    <p>We combine experienced technicians, modern equipment and quality products to give your vehicle the care it deserves.</p>
+    <ul>
+      <li>✓ Experienced technicians</li>
+      <li>✓ Quality spare parts</li>
+      <li>✓ Transparent pricing</li>
+      <li>✓ Customer-first service</li>
+    </ul>
+  </div>
+  <div class="about-image">
+    <div class="image-label">EXPERT CAR CARE</div>
+  </div>
+</section>
+
+<section class="booking" id="booking">
+  <p class="tag">GET STARTED TODAY</p>
+  <h2>BOOK YOUR <span>SERVICE</span></h2>
+  <p class="section-desc">Schedule your next car service with us.</p>
+
+  <form id="bookingForm">
+    <input type="text" id="name" placeholder="Your Name" required>
+    <input type="tel" id="phone" placeholder="Phone Number" required>
+    <input type="text" id="car" placeholder="Car Model" required>
+    <select id="service" required>
+      <option value="">Select Service</option>
+      <option>Car Washing</option>
+      <option>Car Detailing</option>
+      <option>Engine Service</option>
+      <option>Oil Change</option>
+      <option>AC Service</option>
+      <option>General Repair</option>
+    </select>
+    <input type="date" id="date" required>
+    <button type="submit" class="primary-btn">Confirm Booking ↗</button>
+  </form>
+  <p id="message"></p>
+</section>
+
+<footer id="contact">
+  <a href="#" class="logo">AUTO<span>LUX.</span></a>
+  <p>Premium car care. Exceptional driving experiences.</p>
+  <p>© 2026 AutoLux. All rights reserved.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
